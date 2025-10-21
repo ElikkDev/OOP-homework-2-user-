@@ -1,0 +1,14 @@
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\bin\Debug\net8.0\OOP-homework(user).exe
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\bin\Debug\net8.0\OOP-homework(user).deps.json
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\bin\Debug\net8.0\OOP-homework(user).runtimeconfig.json
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\bin\Debug\net8.0\OOP-homework(user).dll
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\bin\Debug\net8.0\OOP-homework(user).pdb
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\OOP-homework(user).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\OOP-homework(user).AssemblyInfoInputs.cache
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\OOP-homework(user).AssemblyInfo.cs
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\OOP-homework(user).csproj.CoreCompileInputs.cache
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\OOP-homework(user).dll
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\refint\OOP-homework(user).dll
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\OOP-homework(user).pdb
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\OOP-homework(user).genruntimeconfig.cache
+C:\Users\mursa\source\repos\OOP-homework(user)\OOP-homework(user)\obj\Debug\net8.0\ref\OOP-homework(user).dll
